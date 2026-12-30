@@ -1,0 +1,6 @@
+{
+  "name": "MarketMind AI",
+  "description": "AI-powered Digital Marketing Audit Tool for SEO, technical checks, keyword opportunities, content audits, AI search optimization, and downloadable PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
